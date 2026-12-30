@@ -9,3 +9,5 @@ revising GitHub and Jenkins integration.
 Jenkins
 
 revising GitHub Webhooks with Jenkins!
+
+i see this is how it goes
