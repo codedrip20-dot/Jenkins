@@ -1,9 +1,11 @@
 # Mission CI/CD
 
-My first Jenkins integration project.
+ Jenkins integration project.
 
 ## Objective
-Learning GitHub and Jenkins integration.
+revising GitHub and Jenkins integration.
 
 ## Build Tool
 Jenkins
+
+revising GitHub Webhooks with Jenkins!
