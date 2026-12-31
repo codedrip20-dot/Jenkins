@@ -1,14 +1,9 @@
-# Mission CI/CD 
+echo "Mission CI/CD started!"
 
- Jenkins integration project.
+echo "Checking repository files..."
 
-## Objective
-revising GitHub and Jenkins integration.
+pwd
 
-## Build Tool
-Jenkins
+ls -lah
 
-revising GitHub Webhooks with Jenkins!
-
-i see this is how it goes
-oo
+echo "Git integration successful!"
